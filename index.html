@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To- Do Lst</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="todo-web">
+        <h1>To-Do List <img src="images/images.png"></h1>
+        <div  class="row">
+            <input type="text" id="input-box" placeholder="Add a new task...">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <!-- Filter Buttons -->
+    <div class="filters">
+        <button onclick="setFilter('all')">All</button>
+        <button onclick="setFilter('active')">Active</button>
+        <button onclick="setFilter('completed')">Completed</button>
+    </div>
+
+    <!-- Dark Mode Toggle -->
+    <div class="dark-mode-toggle">
+        <label>
+        <input type="checkbox" id="darkModeSwitch"> Dark Mode
+        </label>
+    </div>
+        
+        <ul id="list-container">
+            <!-- <li class="checked">Task 1</li>
+            <li>Task 2</li>
+            <li>Task 3</li> -->
+        </ul>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>
